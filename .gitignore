@@ -1,0 +1,16 @@
+[Bb]in/
+[Oo]bj/
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+*.db
+*.sqlite
+/TestResults/
+/artifacts/
+/dist/
+/out/
+.DS_Store

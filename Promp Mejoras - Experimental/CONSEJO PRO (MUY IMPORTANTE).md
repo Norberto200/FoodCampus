@@ -1,0 +1,1 @@
+Improve the code quality, follow Clean Architecture and ensure no layer dependency violations.
